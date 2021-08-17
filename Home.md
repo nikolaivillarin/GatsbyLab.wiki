@@ -1,1 +1,1 @@
-Welcome to the GatsbyLab wiki!
+Github webhook test to Azure.
